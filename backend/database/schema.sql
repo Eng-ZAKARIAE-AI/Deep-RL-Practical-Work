@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS rl_project_db;
+USE rl_project_db;
+
+CREATE TABLE IF NOT EXISTS training_logs (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    run_name VARCHAR(50) NOT NULL,
+    episode INT NOT NULL,
+    reward FLOAT NOT NULL,
+    timestamp TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

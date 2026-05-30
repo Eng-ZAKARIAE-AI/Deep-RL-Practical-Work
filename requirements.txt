@@ -1,0 +1,7 @@
+gymnasium
+streamlit
+numpy
+matplotlib
+mysql-connector-python
+pandas
+torch

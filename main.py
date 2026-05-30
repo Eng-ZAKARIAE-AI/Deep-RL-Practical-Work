@@ -1,0 +1,1 @@
+print('Utilise la commande : docker-compose up --build')
