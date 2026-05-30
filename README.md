@@ -1,11 +1,11 @@
-# 🤖 Deep Reinforcement Learning : Dueling Double DQN
+#  Deep Reinforcement Learning : Dueling Double DQN
 **Architecture AI Engineer Complète (Docker, MySQL, PyTorch, Streamlit)**
 
 Ce projet présente une implémentation avancée de l'algorithme **DQN (Deep Q-Network)** et de ses variantes, conçue pour démontrer une maîtrise complète du cycle de développement d'un agent de Reinforcement Learning, de l'architecture neuronale au déploiement conteneurisé.
 
 ---
 
-## 🚀 Guide d'Évaluation (Pour le Professeur)
+##  Guide d'Évaluation (Pour le Professeur)
 
 Pour évaluer le projet de manière interactive, suivez ces étapes :
 
@@ -19,12 +19,12 @@ Pour évaluer le projet de manière interactive, suivez ces étapes :
     Ouvrez votre navigateur sur : [**http://localhost:8501**](http://localhost:8501)
 
 3.  **Interaction Live :**
-    - Cliquez sur le bouton **"🚀 Lancer l'Entraînement"** pour démarrer l'agent Dueling Double DQN sur l'environnement *CartPole-v1*.
-    - Utilisez le bouton **"🔄 Rafraîchir"** pour observer l'agent apprendre en temps réel (les données sont extraites dynamiquement de la base de données MySQL).
+    - Cliquez sur le bouton **" Lancer l'Entraînement"** pour démarrer l'agent Dueling Double DQN sur l'environnement *CartPole-v1*.
+    - Utilisez le bouton **" Rafraîchir"** pour observer l'agent apprendre en temps réel (les données sont extraites dynamiquement de la base de données MySQL).
 
 ---
 
-## 🧠 Caractéristiques Techniques de l'Agent
+##  Caractéristiques Techniques de l'Agent
 
 L'agent implémenté est une version hybride "state-of-the-art" combinant :
 
@@ -35,7 +35,7 @@ L'agent implémenté est une version hybride "state-of-the-art" combinant :
 
 ---
 
-## 🏗️ Architecture du Système
+##  Architecture du Système
 
 Le projet est structuré selon les standards d'ingénierie logicielle IA :
 
@@ -49,7 +49,7 @@ Le projet est structuré selon les standards d'ingénierie logicielle IA :
 
 ---
 
-## 📊 Visualisation des Résultats
+## Visualisation des Résultats
 
 Les performances sont stockées dans la table `training_logs` et visualisables sous forme de courbes d'apprentissage live sur le dashboard. L'objectif sur CartPole est d'atteindre un score de **500** (stabilité maximale).
 
